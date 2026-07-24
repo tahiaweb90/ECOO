@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .brand {
+    font-family: "Bebas Neue", cursive;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    color: pink;
+}
+.navbar-brand {
+    padding-top: var(--bs-navbar-brand-padding-y);
+    padding-bottom: var(--bs-navbar-brand-padding-y);
+    margin-right: var(--bs-navbar-brand-margin-end);
+    font-size: var(--bs-navbar-brand-font-size);
+    color:pink;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link {
+    color: black;
+    font-size: 20px;
+    border-bottom: 1px solid transparent;
+}
+.navbar-nav .nav-link:hover {
+    border-bottom: 2px solid rgb(231, 120, 205);
+    font-weight: 900;
+    color: pi;
+}
+
+.carousel-item img {
+    
+}
+
+#about p {
+    text-align: justify;
+}
+
+.card-body h5 {
+    font-weight: 600;
+}
+
+.card-body p {
+    color: #7a7a7a;
+}
+
+.card-body h4 {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 0 4px;
+}
+
+#live-clock {
+    background-image: url(https://www.happyearthapparel.com/cdn/shop/files/Banner_1_e15a13a4-85cc-4100-8063-635b19f58f15.jpg?v=1666374662&width=4800);
+    backdrop-filter: brightness(30%);
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    font-size: 44px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 3px #7a7a7a;
+    color: white;
+}
+#product h1{
+    margin-top: 15px;
+}
